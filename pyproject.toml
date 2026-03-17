@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hello-world-professional"
+version = "0.1.0"
+description = "A professional Hello World application."
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "Jules", email = "jules@example.com" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+hello-world = "hello_world.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
